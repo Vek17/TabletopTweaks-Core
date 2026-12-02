@@ -8,7 +8,9 @@ namespace TabletopTweaks.Core.MechanicsChanges {
     public static class AdditionalActivatableAbilityGroups {
         public enum ExtentedActivatableAbilityGroup : int {
             CavalierCharge = 1000,
-            EnergyConversion = 1001
+            EnergyConversion = 1001,
+            AntipaladinWeaponBond = 1002,
+            AntipaladinCruelties = 1003
         }
 
         private static bool IsTTTGroup(this ActivatableAbilityGroup group) {
