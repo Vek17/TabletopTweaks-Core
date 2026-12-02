@@ -1,3 +1,6 @@
+# Version 0.7.17
+* Added support for anti paladin abilities
+
 # Version 0.7.16
 * Fixed a bug where Mythic Improved Critical could not benifit from vulnerability.
 
