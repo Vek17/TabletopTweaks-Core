@@ -9,7 +9,7 @@ namespace TabletopTweaks.Core.Config {
         public virtual bool GroupIsDisabled() => DisableAll;
         public virtual void SetGroupDisabled(bool value) => DisableAll = value;
         //[JsonProperty(ItemConverterType = typeof(SortedDictonaryConverter))]
-        public SortedDictionary<string, SettingData> Settings = new SortedDictionary<string, SettingData>(StringComparer.InvariantCulture);
+        public SortedDictionary<string, SettingData> Settings = new SortedDictionary<string, SettingData>(StringComparer.Ordinal);
         public virtual bool this[string key] => IsEnabled(key);
         public bool IsExpanded = true;
         private bool hasDumpedKeys = false;

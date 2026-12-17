@@ -38,7 +38,7 @@ namespace TabletopTweaks.Core.ModLogic {
                         ObjectCreationHandling = ObjectCreationHandling.Replace,
                         StringEscapeHandling = StringEscapeHandling.Default,
                         Culture = CultureInfo.InvariantCulture,
-                        Converters = new List<JsonConverter>() { new SortedDictonaryConverter(StringComparer.InvariantCulture) }
+                        Converters = new List<JsonConverter>() { new SortedDictonaryConverter(StringComparer.Ordinal) }
                     };
                 }
                 return cachedSettings;
